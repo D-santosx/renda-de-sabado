@@ -95,12 +95,12 @@
   /* FAQ */
   const FAQ = [
     ["O kit é físico ou digital?", "Digital. Você recebe o guia em PDF, a planilha (Excel e Google Planilhas) e os materiais complementares. Tablet, notebook e papéis das imagens só ilustram os arquivos."],
-    ["Como recebo?", "Assim que o pagamento é aprovado, a Kiwify envia um e-mail com o assunto \"Acessar seu produto\". Por ele você entra na área de membros e baixa o guia, a planilha e os modelos quando quiser."],
+    ["Como recebo?", "Assim que o pagamento é aprovado, você recebe um e-mail com o acesso. Por ele você entra na área de membros e baixa o guia, a planilha e os modelos quando quiser."],
     ["Preciso ter experiência?", "Não. Os guias foram escritos para quem está começando, com passo a passo, valores de referência e erros comuns. Algumas atividades pedem cuidados ou equipamentos próprios, e o guia avisa antes de você investir."],
     ["O preço inclui equipamentos?", "Não. Os R$ 47 são do kit digital. O investimento inicial em cada atividade aparece no catálogo como estimativa e depende da sua cidade e do que você já tem."],
     ["O kit garante clientes ou renda?", "Não. O kit organiza o caminho e entrega as ferramentas, mas o resultado depende da sua execução, da demanda e da sua região."],
     ["Funciona no celular?", "Sim. Os PDFs abrem em qualquer celular e a planilha funciona no Excel e no Google Planilhas."],
-    ["Quais formas de pagamento?", "Pix, cartão de crédito e boleto, pelo checkout seguro da Kiwify. Não temos acesso aos dados do seu cartão."]
+    ["Quais formas de pagamento?", "Pix, cartão de crédito e boleto, em ambiente seguro. Não temos acesso aos dados do seu cartão."]
   ];
   $("#faq").innerHTML = FAQ.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("");
 
@@ -109,10 +109,10 @@
   if (C.WHATSAPP) { const a = $("#f-whats"); a.href = "https://wa.me/" + C.WHATSAPP; a.hidden = false; }
   if (C.RAZAO_SOCIAL || C.CNPJ) { const p = $("#f-empresa"); p.textContent = [C.RAZAO_SOCIAL, C.CNPJ && "CNPJ " + C.CNPJ].filter(Boolean).join(" · "); p.hidden = false; }
 
-  /* compra: leva ao checkout da Kiwify do kit */
+  /* compra: leva ao checkout do kit */
   let tm;
   function comprar(id) {
-    const link = (C.KIWIFY || {})[id];
+    const link = (C.CHECKOUT || {})[id];
     if (link) { window.location.href = link; return; }
     const el = $("#toast"); el.textContent = "As vendas deste kit abrem em breve."; el.classList.add("on");
     clearTimeout(tm); tm = setTimeout(() => el.classList.remove("on"), 3200);

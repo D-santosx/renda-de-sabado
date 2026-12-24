@@ -1,8 +1,8 @@
 // Configuração do site Renda de Sábado.
-// Cole aqui o link de checkout de cada kit na Kiwify (Produto › Links de checkout).
+// Cole aqui o link de checkout de cada kit.
 // Enquanto o link de um kit estiver vazio, o botão dele mostra "vendas abrem em breve".
 window.RDS_CONFIG = {
-  KIWIFY: {
+  CHECKOUT: {
     "01": "",  // Aluguel de mesas e cadeiras
     "02": "",  // Aluguel de pula-pula
     "03": "",  // Pegue e monte de festas
