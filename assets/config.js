@@ -4,8 +4,8 @@
 window.RDS_CONFIG = {
   CHECKOUT: {
     "01": "https://pay.kiwify.com.br/vApb7q0",  // Aluguel de mesas e cadeiras
-    "02": "",  // Aluguel de pula-pula
-    "03": "",  // Pegue e monte de festas
+    "02": "https://pay.kiwify.com.br/k6MKI66",  // Aluguel de pula-pula
+    "03": "https://pay.kiwify.com.br/iolD4rl",  // Pegue e monte de festas
     "04": "",  // Bolo de pote por encomenda
     "05": "",  // Lavagem de carro a domicílio
     "06": "",  // Montagem de móveis
