@@ -1,0 +1,19 @@
+// Configuração do site Renda de Sábado.
+// Cole aqui o link de checkout de cada kit na Kiwify (Produto › Links de checkout).
+// Enquanto o link de um kit estiver vazio, o botão dele mostra "vendas abrem em breve".
+window.RDS_CONFIG = {
+  KIWIFY: {
+    "01": "",  // Aluguel de mesas e cadeiras
+    "02": "",  // Aluguel de pula-pula
+    "03": "",  // Pegue e monte de festas
+    "04": "",  // Bolo de pote por encomenda
+    "05": "",  // Lavagem de carro a domicílio
+    "06": "",  // Montagem de móveis
+    "07": "",  // Garçom e churrasqueiro de eventos
+    "08": ""   // Higienização de estofados
+  },
+  CONTATO_EMAIL: "rendadesabado@hotmail.com",
+  WHATSAPP: "",           // ex.: 5527999999999 (só números, com DDI e DDD)
+  RAZAO_SOCIAL: "",       // ex.: Fulano de Tal ME
+  CNPJ: ""                // ex.: 00.000.000/0001-00
+};

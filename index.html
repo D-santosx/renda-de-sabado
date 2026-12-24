@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renda de Sábado · Kits para começar uma renda extra com tudo pronto</title>
+<meta name="description" content="Kits digitais com guia completo, planilha de gestão e modelos prontos para começar uma renda extra sem largar seu emprego. R$ 47 por kit, com entrega imediata por e-mail.">
+<meta property="og:title" content="Renda de Sábado · Renda extra com tudo pronto">
+<meta property="og:description" content="Guia, planilha e modelos prontos para começar sua renda extra. R$ 47 por kit.">
+<meta property="og:image" content="https://d-santosx.github.io/renda-de-sabado/assets/og.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a href="#inicio" aria-label="Renda de Sábado, início"><img src="assets/logo.svg" alt="Renda de Sábado" width="125" height="46"></a>
+    <nav>
+      <a class="l" href="#como-funciona">Como funciona</a>
+      <a class="l" href="#kits">Kits</a>
+      <a class="l" href="#duvidas">Dúvidas</a>
+      <a class="btn btn-claro" href="#kits">Ver os kits</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="rot">Kits digitais de renda extra</span>
+      <h1>Comece uma renda extra <em>com tudo pronto.</em></h1>
+      <p>Escolha uma atividade e receba o guia completo, a planilha de gestão e os modelos certos para ela. Você começa sem montar nada do zero e sem largar seu emprego.</p>
+      <div class="ctas">
+        <a class="btn btn-sol" href="#teste">Descobrir minha renda</a>
+        <a class="btn btn-linha" href="#kits">Ver os 8 kits</a>
+      </div>
+    </div>
+    <div class="visual"><img src="assets/mockups/04.webp" width="1000" height="800" alt="Kit Bolo de pote: guia no tablet, planilha de encomendas no notebook e página impressa do guia"></div>
+  </div>
+</section>
+
+<div class="provas">
+  <div class="wrap">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="#0F4C45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18"/></svg>R$ 47 por kit, no Pix ou cartão</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="#0F4C45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>Entrega imediata por e-mail</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="#0F4C45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Pagamento seguro pela Kiwify</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="#0F4C45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg>Abre no celular e no computador</div>
+  </div>
+</div>
+
+<section class="sec" id="como-funciona">
+  <div class="wrap">
+    <span class="rot">Como funciona</span>
+    <h2>Da escolha ao primeiro cliente, em quatro passos.</h2>
+    <div class="passos">
+      <div class="passo"><b>01</b><h3>Escolha seu kit</h3><p>Faça o teste ou navegue pelo catálogo e veja o que vem em cada um.</p></div>
+      <div class="passo"><b>02</b><h3>Pague com segurança</h3><p>Pix, cartão ou boleto, pelo checkout da Kiwify. Seus dados de pagamento não passam por nós.</p></div>
+      <div class="passo"><b>03</b><h3>Receba na hora</h3><p>Assim que o pagamento é aprovado, a Kiwify envia o acesso para o seu e-mail. Baixe quando quiser.</p></div>
+      <div class="passo"><b>04</b><h3>Coloque em prática</h3><p>Siga o guia no seu ritmo, use a planilha desde o primeiro orçamento e os modelos prontos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec teste" id="teste">
+  <div class="wrap">
+    <div>
+      <span class="rot">Teste rápido</span>
+      <h2>Qual renda extra combina com você?</h2>
+      <p class="lead">Três perguntas sobre o que você gosta de fazer, quanto pode investir para começar e onde prefere trabalhar.</p>
+    </div>
+    <div class="quiz" id="quiz" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="sec" id="kits">
+  <div class="wrap">
+    <div class="cat-top">
+      <div>
+        <span class="rot">Catálogo</span>
+        <h2>Escolha sua renda extra.</h2>
+        <p class="lead">Cada kit é feito para uma atividade: quem faz bolo recebe receitas e ficha de custo; quem aluga mesas recebe contrato e controle de estoque.</p>
+      </div>
+    </div>
+    <div class="chips" role="group" aria-label="Filtrar por investimento inicial" id="chips"></div>
+    <div class="grade" id="grade"></div>
+    <p class="nota">O valor de R$ 47 é do kit digital e não inclui equipamentos. As faixas de investimento inicial são estimativas dos guias e variam conforme a cidade e o que você já tem.</p>
+  </div>
+</section>
+
+<section class="sec" id="detalhes" style="padding-top:0">
+  <div class="wrap">
+    <span class="rot">Por dentro dos kits</span>
+    <h2>Cada kit é feito para a sua renda.</h2>
+    <div class="abas" role="tablist" id="abas"></div>
+    <div class="painel" role="tabpanel" id="painel"></div>
+  </div>
+</section>
+
+<section class="sec" id="duvidas">
+  <div class="wrap">
+    <span class="rot">Dúvidas</span>
+    <h2>Perguntas frequentes.</h2>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <span class="card-logo"><img src="assets/logo.svg" alt="Renda de Sábado" width="120" height="44"></span>
+        <p style="margin-top:18px;max-width:320px">Kits digitais para começar uma renda extra com tudo pronto.</p>
+      </div>
+      <div><h4>Navegação</h4><a href="#teste">Teste</a><a href="#kits">Kits</a><a href="#duvidas">Dúvidas</a></div>
+      <div><h4>Contato</h4><a href="https://instagram.com/rendadesabado" target="_blank" rel="noopener">Instagram @rendadesabado</a><a id="f-email" hidden></a><a id="f-whats" hidden target="_blank" rel="noopener">WhatsApp</a></div>
+      <div><h4>Informações</h4><a href="termos.html">Termos de uso</a><a href="privacidade.html">Privacidade</a><a href="reembolso.html">Reembolso</a></div>
+    </div>
+    <div class="legal">
+      <p id="f-empresa" hidden></p>
+      <p style="font-size:11px;opacity:.75;margin-bottom:6px">Direito de arrependimento em até 7 dias da compra, conforme o art. 49 do CDC. <a href="reembolso.html" style="display:inline;color:inherit;text-decoration:underline">Saiba mais</a>.</p>
+      <p>Os kits são materiais digitais de orientação. Não incluem equipamentos e não garantem clientes, vendas ou resultados: os resultados dependem da execução, da demanda e da região de cada pessoa. Pagamento e entrega processados pela Kiwify.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/config.js"></script>
+<script src="assets/kits.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

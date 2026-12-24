@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reembolso e garantia · Renda de Sábado</title>
+<meta name="description" content="Garantia de 7 dias nos kits digitais da Renda de Sábado.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <a href="index.html" aria-label="Renda de Sábado, início"><img src="assets/logo.svg" alt="Renda de Sábado" width="125" height="46"></a>
+    <nav><a class="l" href="index.html#kits">Kits</a><a class="l" href="index.html#duvidas">Dúvidas</a><a class="btn btn-claro" href="index.html#kits">Ver os kits</a></nav>
+  </div>
+</header>
+<main class="pg"><div class="wrap">
+
+<div class="folha">
+  <span class="rot">Informações</span>
+  <h1>Reembolso e garantia</h1>
+  <p class="atualizado">Atualizado em 24 de dezembro de 2026.</p>
+  <h2>Garantia de 7 dias</h2>
+  <p>Você pode desistir da compra em até 7 dias corridos contados da data do pagamento, sem precisar explicar o motivo, como prevê o artigo 49 do Código de Defesa do Consumidor para compras feitas pela internet.</p>
+  <h2>Como pedir</h2>
+  <ol>
+    <li>Abra o e-mail da Kiwify com o assunto “Acessar seu produto” ou entre em kiwify.com.br com o e-mail da compra, vá em <b>Meus pedidos</b> e escolha <b>Solicitar reembolso</b>.</li>
+    <li>Se preferir, escreva <span data-contato>pelo e-mail de contato informado no rodapé do site</span> informando o e-mail usado na compra e o kit.</li>
+    <li>O valor volta pelo mesmo meio de pagamento: no Pix, para a conta de origem; no cartão, o prazo de aparecer na fatura depende do banco emissor.</li>
+  </ol>
+  <h2>Depois do reembolso</h2>
+  <p>O acesso ao kit na área de membros da Kiwify é encerrado automaticamente. Pedimos que os arquivos baixados não sejam mais usados nem compartilhados.</p>
+  <h2>Depois dos 7 dias</h2>
+  <p>Fora do prazo de arrependimento não há reembolso, exceto se o arquivo entregue estiver com defeito e não for corrigido. Nesse caso, fale com a gente: enviamos a versão corrigida ou devolvemos o valor.</p>
+</div>
+
+</div></main>
+<footer class="rodape" style="padding-top:40px">
+  <div class="wrap">
+    <div class="legal" style="border-top:0;padding-top:0">
+      <p style="margin-bottom:8px"><a href="termos.html" style="display:inline">Termos de uso</a> · <a href="privacidade.html" style="display:inline">Privacidade</a> · <a href="reembolso.html" style="display:inline">Reembolso</a><span id="f-sep" hidden> · </span><a id="f-email" hidden style="display:inline"></a></p>
+      <p data-empresa hidden></p>
+      <p>Os kits são materiais digitais de orientação. Não incluem equipamentos e não garantem clientes, vendas ou resultados. Pagamento e entrega processados pela Kiwify.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/config.js"></script>
+<script>
+(function(){var C=window.RDS_CONFIG||{};
+document.querySelectorAll('[data-empresa]').forEach(function(el){var t=[C.RAZAO_SOCIAL,C.CNPJ&&('CNPJ '+C.CNPJ)].filter(Boolean).join(' · ');if(t){el.textContent=t;el.hidden=false;}});
+document.querySelectorAll('[data-contato]').forEach(function(el){if(C.CONTATO_EMAIL){el.innerHTML='<a href="mailto:'+C.CONTATO_EMAIL+'">'+C.CONTATO_EMAIL+'</a>';}});
+var e=document.getElementById('f-email');if(e&&C.CONTATO_EMAIL){e.href='mailto:'+C.CONTATO_EMAIL;e.textContent=C.CONTATO_EMAIL;e.hidden=false;document.getElementById('f-sep').hidden=false;}
+})();
+</script>
+
+</body>
+</html>
