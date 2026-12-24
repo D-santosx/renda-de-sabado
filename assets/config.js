@@ -3,7 +3,7 @@
 // Enquanto o link de um kit estiver vazio, o botão dele mostra "vendas abrem em breve".
 window.RDS_CONFIG = {
   CHECKOUT: {
-    "01": "",  // Aluguel de mesas e cadeiras
+    "01": "https://pay.kiwify.com.br/vApb7q0",  // Aluguel de mesas e cadeiras
     "02": "",  // Aluguel de pula-pula
     "03": "",  // Pegue e monte de festas
     "04": "",  // Bolo de pote por encomenda
