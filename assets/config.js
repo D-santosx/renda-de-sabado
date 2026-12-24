@@ -6,7 +6,7 @@ window.RDS_CONFIG = {
     "01": "https://pay.kiwify.com.br/vApb7q0",  // Aluguel de mesas e cadeiras
     "02": "https://pay.kiwify.com.br/k6MKI66",  // Aluguel de pula-pula
     "03": "https://pay.kiwify.com.br/iolD4rl",  // Pegue e monte de festas
-    "04": "",  // Bolo de pote por encomenda
+    "04": "https://pay.kiwify.com.br/RCCDYEn",  // Bolo de pote por encomenda
     "05": "",  // Lavagem de carro a domicílio
     "06": "",  // Montagem de móveis
     "07": "",  // Garçom e churrasqueiro de eventos
