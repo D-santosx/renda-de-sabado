@@ -12,6 +12,7 @@ window.RDS_CONFIG = {
     "07": "",  // Garçom e churrasqueiro de eventos
     "08": ""   // Higienização de estofados
   },
+  META_PIXEL_ID: "",     // ID do pixel da Meta (Gerenciador de Eventos). Vazio = sem medição.
   CONTATO_EMAIL: "rendadesabado@hotmail.com",
   WHATSAPP: "",           // ex.: 5527999999999 (só números, com DDI e DDD)
   RAZAO_SOCIAL: "",       // ex.: Fulano de Tal ME

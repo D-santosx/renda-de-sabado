@@ -113,6 +113,7 @@
   let tm;
   function comprar(id) {
     const link = (C.CHECKOUT || {})[id];
+    if (window.rdsEvento) rdsEvento("InitiateCheckout", { content_ids: ["kit-" + id], value: 47, currency: "BRL" });
     if (link) { window.location.href = link; return; }
     const el = $("#toast"); el.textContent = "As vendas deste kit abrem em breve."; el.classList.add("on");
     clearTimeout(tm); tm = setTimeout(() => el.classList.remove("on"), 3200);
