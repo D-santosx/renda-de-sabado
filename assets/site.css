@@ -219,3 +219,5 @@ details p{padding:0 0 22px;color:var(--texto2);max-width:760px}
 .lp-barra .btn{min-height:48px;flex:none}
 @media(min-width:901px){.lp-barra{display:none}}
 @media(max-width:900px){.lp-2{grid-template-columns:1fr;gap:24px}.lp-oferta{grid-template-columns:1fr;padding:22px;gap:22px}.lp-oferta img{max-width:200px}.lp-oferta .btn-g{width:100%}.lp-hero .btn-g{width:100%}.lp-paginas{grid-template-columns:repeat(3,minmax(160px,1fr));overflow-x:auto;scroll-snap-type:x mandatory}.lp-paginas figure{scroll-snap-align:start}.lp-outros{grid-template-columns:1fr}.lp main{padding-bottom:70px}}
+.tag{display:inline-block;font:700 11px "Space Grotesk";letter-spacing:.06em;text-transform:uppercase;font-style:normal;color:var(--verde);background:#E3F0EC;border-radius:6px;padding:3px 7px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+.lp .lead{font-size:18px}
