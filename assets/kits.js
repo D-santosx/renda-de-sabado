@@ -15,7 +15,7 @@ window.KITS = [
  {id:"04", slug:"bolo-de-pote", nome:"Bolo de pote por encomenda", cor:"#8C55A0", nivel:"baixo", inv:"R$\u00a0300 a R$\u00a0600",
   area:"alimentos", lugar:"casa",
   desc:"Produza em casa, só o que já foi vendido, com o custo calculado antes de vender.",
-  itens:["Receitas testadas: massas, recheios, calda e montagem","Planilha com ficha técnica que calcula o custo e o preço do pote","Tabela de validade e modelo de rótulo com alérgenos","Mensagens de cardápio, encomenda, sinal e revenda","Checklists de produção e entrega"]},
+  itens:["Receitas testadas: massas, recheios, calda e montagem","Planilha com ficha técnica que calcula o custo e o preço do pote","Tabela de validade e modelo de rótulo com alérgenos","Mensagens de cardápio, encomenda, pagamento de entrada e revenda","Checklists de produção e entrega"]},
  {id:"05", slug:"lavagem-de-carro", nome:"Lavagem de carro a domicílio", cor:"#19A6B3", nivel:"baixo", inv:"R$\u00a0450 a R$\u00a0850",
   area:"servicos", lugar:"cliente",
   desc:"Lavagem a seco na garagem do cliente, sem mangueira e sem sujar o chão.",
